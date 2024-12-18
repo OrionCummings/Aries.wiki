@@ -1,5 +1,79 @@
-<img src="https://github.com/OrionCummings/Aries/blob/main/Resources/aires-file-icon.svg?raw=true" alt="The Aires logo and file icon" width="300"/>
+![The Aires logo and file icon](https://github.com/OrionCummings/Aries/blob/main/Resources/aries-file-icon.png) 
 
-Welcome to the Aries wiki!
+# Welcome to the Aries Project wiki!
+
+Here, you can find tons of pages explaining technical topics directly and indirectly related to the Aires Project. The following material is categorized by assumed prerequisite knowledge and marked by contained content. There is no particular order within these categories. These markings are listed at the bottom of this page.
+
+Core articles are dedicated to explaining exactly what Aires is and what it is not. Core articles aim to solidify a common understanding of the goals and requirements of this project. These articles may or may not assume an understanding of the relevant underlying concepts.
+
+Novice articles are written for an audience that is not familiar with basic concepts in computer science, computer and electrical engineering, or systems engineering.
+
+Apprentice articles are designed to build upon some of the novice article topics and give a reader a clearer understanding of how these concepts may be used.
+
+Expert articles are meant for an experienced audience looking for challenging and interesting technical topics. To be clear, the development team is learning with the audience so these articles may contain errors. If you find such errors, please let us know by creating an issue.
+
+External material is material that the development has found useful over the course of this project. It is not categorized in any other manner.
+
+If you have an idea for a new or existing article, please let us know by creating an issue.
+
+### 🌑 Core Articles
+* What is the Aires Project?
+* What is the Aires Programming Language (APL)?
+* What is the Aires Assembly Language (AAL)?
+* What is the Aires Hardware Emulator (AHE)?
+* What is the Aires Hardware Package (AHP)?
+* Who is the on the development team?
+* How can I contribute?
+  
+### 🌒 Novice Articles
+* Basic Computer Components [CS/ECE/EE/SE]
+* Bases: Binary, Octal, Decimal, and Hexadecimal Explained [MA/CS/EE/ECE]
+* ASCII [CS/ECE]
+* Variables: Types and Scope [CS]
+* Operations as Functions [CS]
+* Requirements: How to Keep Your Projects Constrained [SE]
+* What is Computer Science? [CS]
+* What is Electrical Engineering? [EE]
+* What is Electrical & Computer Engineering? [ECE]
+* What is Systems Engineering? [SE]
+* Writing (Good) Software Documentation [CS/ECE/EE/SE]
+* How is Data Stored on a Computer?
+
+### 🌓 Apprentice Articles
+* IEEE-574: How Computers Store Fractions [CS/ECE/SE]
+* Deterministic Finite Automata & Regular Expressions [CS]
+* What is the Stack? [CS]
+* What is the Heap? [CS]
+* What is a Process? [CS]
+* Compilers: How do Programs Become Processes? [CS/ECE]
+* Software Testing [CS/ECE/SE]
+* Hardware-in-the-Loop (HIL) Testing [CS/ECE/EE/SE]
+* Operating Systems [CS/ECE]
+* The OSI Model [CS/ECE]
+
+### 🌔 Expert Articles
+* Context Free Grammars [CS]
+* Name Mangling: How Languages Support Function Overloading [CS]
+* CPU Pipelining [CS/ECE]
+* Caching [CS/ECE]
+
+### 🌕 External Material
+* [Ben Eater](https://eater.net/)
+* [Fabian Schuiki](https://www.youtube.com/@fabianschuiki)
+* [Sebastian Lague](https://www.youtube.com/@SebastianLague)
+* [Branch Education](https://www.youtube.com/@BranchEducation)
+* [Jacob Sorber](https://www.youtube.com/@JacobSorber)
+* [Core Dumped](https://www.youtube.com/@CoreDumpped)
+* [mattbatwings](https://www.youtube.com/@mattbatwings)
+* [Introduction to the Theory of Computation, Second Edition, Michael Sipser](https://fuuu.be/polytech/INFOF408/Introduction-To-The-Theory-Of-Computation-Michael-Sipser.pdf)
+
+### Markings
+* MA: Mathematics
+* CS: Computer Science
+* CE: Computer Engineering
+* EE: Electrical Engineering
+* ECE: Electrical & Computer Engineering
+* SE: Systems Engineering
+
 
 
