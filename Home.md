@@ -45,7 +45,7 @@ If you have an idea for a new or existing article, please let us know by creatin
 * What is the Stack? [CS]
 * What is the Heap? [CS]
 * What is a Process? [CS]
-* Compilers: How do Programs Become Processes? [CS/ECE]
+* How do Programs Become Processes? [CS/ECE]
 * Software Testing [CS/ECE/SE]
 * Hardware-in-the-Loop (HIL) Testing [CS/ECE/EE/SE]
 * Operating Systems [CS/ECE]
