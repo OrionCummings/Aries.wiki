@@ -30,7 +30,7 @@ If you have an idea for a new or existing article, please let us know by creatin
 * 🔜 What is Electrical Engineering? [EE]
 * 🔜 What is Electrical & Computer Engineering? [ECE]
 * 🔜 What is Systems Engineering? [SE]
-* 🔜 Basic Computer Components [CS/ECE/EE/SE]
+* 🅰️ [Basic Computer Components](https://github.com/OrionCummings/Aries/wiki/Basic-computer-components) [CS/ECE/EE/SE]
 * 🔜 Basic Computer Architecture [CS/ECE/EE]
 * 🔜 Bases: Binary, Octal, Decimal, and Hexadecimal Explained [MA/CS/EE/ECE]
 * 🔜 ASCII [CS/ECE]
