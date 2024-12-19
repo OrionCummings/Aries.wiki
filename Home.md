@@ -40,6 +40,8 @@ If you have an idea for a new or existing article, please let us know by creatin
 * 🔜 Writing (Good) Software Documentation [CS/ECE/EE/SE]
 * 🔜 How is Data Stored on a Computer?
 * 🔜 Boolean Algebra & Logical Operations [CS/ECE]
+* 🔜 Endianness [CS/ECE]
+* 🔜 What is Ohm's Law? [ECE/EE]
 
 ### 🌓 Apprentice Articles
 * 🔜 IEEE-574: How Computers Store Fractions [CS/ECE/SE]
