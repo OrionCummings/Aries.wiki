@@ -21,7 +21,7 @@ If you have an idea for a new or existing article, please let us know by creatin
 * What is the Aires Programming Language (APL)?
 * What is the Aires Assembly Language (AAL)?
 * [What is the Aires Hardware Emulator (AHE)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Emulator-(AHE)%3F)
-* What is the Aires Hardware Package (AHP)?
+* [What is the Aires Hardware Package (AHP)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Package-(AHP)%3F)
 * [Who is the on the development team?](https://github.com/OrionCummings/Aries/wiki/Who-is-the-on-the-development-team%3F)
 * How can I contribute?
   
