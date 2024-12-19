@@ -2,7 +2,7 @@
 
 # Welcome to the Aries Project wiki!
 
-Here, you can find tons of pages explaining technical topics directly and indirectly related to the Aires Project. The following material is categorized by assumed prerequisite knowledge and marked by contained content. There is no particular order within these categories. These markings are listed at the bottom of this page.
+Here, you can find tons of pages explaining technical topics directly and indirectly related to the Aires Project. The following material is categorized by assumed prerequisite knowledge and marked by relevant field. There is no particular order within these categories. These markings are listed at the bottom of this page.
 
 Core articles are dedicated to explaining exactly what Aires is and what it is not. Core articles aim to solidify a common understanding of the goals and requirements of this project. These articles may or may not assume an understanding of the relevant underlying concepts.
 
@@ -60,6 +60,8 @@ If you have an idea for a new or existing article, please let us know by creatin
 
 ### 🌔 Expert Articles
 * 🔜 Context Free Grammars [CS]
+* 🔜 CPU Scheduling [CS]
+* 🔜 Branch Prediction [CS/ECE]
 * 🔜 Name Mangling: How Languages Support Function Overloading [CS]
 * 🔜 CPU Pipelining [CS/ECE]
 * 🔜 [Caching](https://github.com/OrionCummings/Aries/wiki/Caching) [CS/ECE]
@@ -75,7 +77,7 @@ If you have an idea for a new or existing article, please let us know by creatin
 * [mattbatwings](https://www.youtube.com/@mattbatwings)
 * [Introduction to the Theory of Computation, Second Edition, Michael Sipser](https://fuuu.be/polytech/INFOF408/Introduction-To-The-Theory-Of-Computation-Michael-Sipser.pdf)
 
-### Markings
+### Field Markings
 * MA: Mathematics
 * CS: Computer Science
 * CE: Computer Engineering
