@@ -17,45 +17,53 @@ External material is material that the development has found useful over the cou
 If you have an idea for a new or existing article, please let us know by creating an issue.
 
 ### 🌑 Core Articles
-* What is the Aires Project?
-* What is the Aires Programming Language (APL)?
-* What is the Aires Assembly Language (AAL)?
-* [What is the Aires Hardware Emulator (AHE)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Emulator-(AHE)%3F)
-* [What is the Aires Hardware Package (AHP)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Package-(AHP)%3F)
-* [Who is the on the development team?](https://github.com/OrionCummings/Aries/wiki/Who-is-the-on-the-development-team%3F)
-* How can I contribute?
+* 🔜 What is the Aires Project?
+* 🔜 What is the Aires Programming Language (APL)?
+* 🔜 What is the Aires Assembly Language (AAL)?
+* 🔜 [What is the Aires Hardware Emulator (AHE)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Emulator-(AHE)%3F)
+* 🔜 [What is the Aires Hardware Package (AHP)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Package-(AHP)%3F)
+* 🔜 [Who is the on the development team?](https://github.com/OrionCummings/Aries/wiki/Who-is-the-on-the-development-team%3F)
+* 🔜 How can I contribute?
   
 ### 🌒 Novice Articles
-* Basic Computer Components [CS/ECE/EE/SE]
-* Bases: Binary, Octal, Decimal, and Hexadecimal Explained [MA/CS/EE/ECE]
-* ASCII [CS/ECE]
-* Variables: Types and Scope [CS]
-* Operations as Functions [CS]
-* Requirements: How to Keep Your Projects Constrained [SE]
-* What is Computer Science? [CS]
-* What is Electrical Engineering? [EE]
-* What is Electrical & Computer Engineering? [ECE]
-* What is Systems Engineering? [SE]
-* Writing (Good) Software Documentation [CS/ECE/EE/SE]
-* How is Data Stored on a Computer?
+* 🔜 What is Computer Science? [CS]
+* 🔜 What is Electrical Engineering? [EE]
+* 🔜 What is Electrical & Computer Engineering? [ECE]
+* 🔜 What is Systems Engineering? [SE]
+* 🔜 Basic Computer Components [CS/ECE/EE/SE]
+* 🔜 Basic Computer Architecture [CS/ECE/EE]
+* 🔜 Bases: Binary, Octal, Decimal, and Hexadecimal Explained [MA/CS/EE/ECE]
+* 🔜 ASCII [CS/ECE]
+* 🔜 Variables: Types and Scope [CS]
+* 🔜 Operations as Functions [CS]
+* 🔜 Requirements: How to Keep Your Projects Focused [SE]
+* 🔜 Writing (Good) Software Documentation [CS/ECE/EE/SE]
+* 🔜 How is Data Stored on a Computer?
+* 🔜 Boolean Algebra & Logical Operations [CS/ECE]
 
 ### 🌓 Apprentice Articles
-* IEEE-574: How Computers Store Fractions [CS/ECE/SE]
-* Deterministic Finite Automata & Regular Expressions [CS]
-* What is the Stack? [CS]
-* What is the Heap? [CS]
-* What is a Process? [CS]
-* How do Programs Become Processes? [CS/ECE]
-* Software Testing [CS/ECE/SE]
-* Hardware-in-the-Loop (HIL) Testing [CS/ECE/EE/SE]
-* Operating Systems [CS/ECE]
-* The OSI Model [CS/ECE]
+* 🔜 IEEE-574: How Computers Store Fractions [CS/ECE/SE]
+* 🔜 Deterministic Finite Automata & Regular Expressions [CS]
+* 🔜 What is the Stack? [CS]
+* 🔜 What is the Heap? [CS]
+* 🔜 What is a Process? [CS]
+* 🔜 How do Programs Become Processes? [CS/ECE]
+* 🔜 Software Testing [CS/ECE/SE]
+* 🔜 Hardware-in-the-Loop (HIL) Testing [CS/ECE/EE/SE]
+* 🔜 Operating Systems [CS/ECE]
+* 🔜 The OSI Model [CS/ECE]
+* 🔜 RS-232 [ECE/EE]
+* 🔜 RS-422 [ECE/EE]
+* 🔜 The Inter-Integrated Circuit (I2C) Protocol [ECE/EE]
+* 🔜 The Serial Peripheral Interface (SPI) [ECE/EE]
+* 🔜 The Universal Serial Bus (USB) [ECE/EE]
 
 ### 🌔 Expert Articles
-* Context Free Grammars [CS]
-* Name Mangling: How Languages Support Function Overloading [CS]
-* CPU Pipelining [CS/ECE]
-* [Caching](https://github.com/OrionCummings/Aries/wiki/Caching) [CS/ECE]
+* 🔜 Context Free Grammars [CS]
+* 🔜 Name Mangling: How Languages Support Function Overloading [CS]
+* 🔜 CPU Pipelining [CS/ECE]
+* 🔜 [Caching](https://github.com/OrionCummings/Aries/wiki/Caching) [CS/ECE]
+* 🔜 How to Support IEE-754 32-Bit Floating Point Numbers in Hardware [CS/ECE/EE]
 
 ### 🌕 External Material
 * [Ben Eater](https://eater.net/)
