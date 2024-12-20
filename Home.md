@@ -1,6 +1,6 @@
 ![The Aires logo and file icon](https://github.com/OrionCummings/Aries/blob/main/Resources/aries-file-icon.png) 
 
-# Welcome to the Aries Project wiki!
+# Welcome to the Aries Project Wiki!
 
 Here, you can find tons of pages explaining technical topics directly and indirectly related to the Aires Project. The following material is categorized by assumed prerequisite knowledge and marked by relevant field. There is no particular order within these categories. These markings are listed at the bottom of this page.
 
