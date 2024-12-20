@@ -68,7 +68,7 @@ If you have an idea for a new or existing article, please let us know by creatin
 * 🔜 CPU Pipelining [CS/ECE]
 * 🔜 [Caching](https://github.com/OrionCummings/Aries/wiki/Caching) [CS/ECE]
 * 🔜 How to Support IEE-754 32-Bit Floating Point Numbers in Hardware [CS/ECE/EE]
-* 🔜 [PCB Design in KiCad 8](https://github.com/OrionCummings/Aries/wiki/PCB-Design-in-KiCad-8)
+* 🔜 [PCB Design in KiCad 8](https://github.com/OrionCummings/Aries/wiki/PCB-Design-in-KiCad-8) [ECE/EE]
 
 ### 🌕 External Material
 * [Ben Eater](https://eater.net/)
