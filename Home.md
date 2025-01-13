@@ -45,7 +45,7 @@ If you have an idea for a new or existing article, please let us know by creatin
 * 🔜 Bit Twiddling [CS/ECE]
 
 ### 🌓 Apprentice Articles
-* 🔜 CPU Design Considerations [CS/ECE/EE]
+* 🔜 [CPU Design Considerations](https://github.com/OrionCummings/Aries/wiki/CPU-Design-Considerations) [CS/ECE/EE]
 * 🔜 IEEE-574: How Computers Store Fractions [CS/ECE/SE]
 * 🔜 Deterministic Finite Automata & Regular Expressions [CS]
 * 🔜 What is the Stack? [CS]
