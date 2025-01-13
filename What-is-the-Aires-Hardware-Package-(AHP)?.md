@@ -1,5 +1,8 @@
 The Aires Hardware Package (AHP) is a 32-bit central processing unit and its associated peripheral devices. The AHP is designed to be **flexible** and **transparent**.
 
+### Notes/Fixes
+* Clarify the differences between AHP, AHC, and AAL
+* Why is the AHP page 95% AHC content?
 
 ### System Requirements
 
@@ -32,4 +35,22 @@ The following are the requirements that the AHP must follow:
 
 7) The AHC shall maintain 4-bit memory alignment.
 
-*Requirements may be referred to by appending the requirement number to the relevant component. Ex: AHC4, AHE17, or APL28.*
+8) The following instructions must be supported by the AHC:
+* HLT: Halts the program
+* NOP: No operation
+* ADD A B C: Adds the contents of registers A and B and places the result in register C while setting the appropriate flags.
+* ADDI I A B: Adds the value of I and the contents of register A and places the result in register B while setting the appropriate flags.
+* SUB A B C: Subtracts the contents of registers A and B and places the result in register C while setting the appropriate flags.
+* SUBI I A B: Subtracts the value of I and the contents of register A and places the result in register B while setting the appropriate flags.
+* CMP A B: Compares the contents of registers A and B and sets appropriate flags.
+* BNE X: If the zero flag is set, jump to address X.
+* J X: Jumps to address X.
+* CALL S: Calls a subroutine S
+* RET: Returns from a subroutine
+
+9) The instruction represented by 32 zeros shall be invalid.
+
+
+
+
+*Requirements may be referenced by appending the requirement number to the relevant component. Ex: AHC4, AHE17, or APL28.*
