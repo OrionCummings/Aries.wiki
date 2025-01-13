@@ -12,11 +12,11 @@ The following are the requirements that the AHP must follow:
 3) The AHC shall support a variable clock speed ranging from a human timescale to a useful timescale. This range shall include the range 0.1 - 10,000.
 
 4) The AHC will have 16 registers categorized as follows:
- * 12 32-bit general purpose registers
- * 1 32-bit instruction pointer
- * 1 32-bit stack pointer
- * 1 32-bit base pointer
- * 1 8-bit flag register
+ * 12 32-bit general purpose registers (A, B, C, D, E, F, G, H, I, J, K, L)
+ * 1 32-bit program counter (PC)
+ * 1 32-bit stack pointer (SP)
+ * 1 32-bit base pointer (BP)
+ * 1 8-bit flag register (FL)
 
 5) The AHC shall have 7 1-bit flags. These flags shall be set by the following rules:
 
