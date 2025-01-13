@@ -9,7 +9,7 @@ The following are the requirements that the AHP must follow:
 
 2) The AHC shall be little endian.
 
-3) The AHC shall support a variable clock speed ranging from a human timescale to a useful timescale. An estimate for this range is 0.1 - 10,000 Hz.
+3) The AHC shall support a variable clock speed ranging from a human timescale to a useful timescale. This range shall include the range 0.1 - 10,000.
 
 4) The AHC will have 16 registers categorized as follows:
  * 12 32-bit general purpose registers
