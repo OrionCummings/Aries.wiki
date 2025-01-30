@@ -57,6 +57,13 @@ Example(s):
 
 
 ## j (Jump)
+Sets instruction execution to continue at the target address.
+
+Example(s):
+| Valid Call(s) | Description |
+|-|-|
+| `j 25` | Sets up program execution from address 25 |
+| `j loop` | Sets up program execution from the computed address of the label `loop`. Fails if `loop` is not defined. |
 
 
 ## bne (Branch Not Equal)
