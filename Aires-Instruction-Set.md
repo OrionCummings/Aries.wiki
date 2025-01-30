@@ -40,21 +40,56 @@ Example(s):
 
 ## ld (Load)
 
+| Valid Call(s) | Description |
+|-|-|
+| | |
 
 ## ldi (Load Immediate)
 
+| Valid Call(s) | Description |
+|-|-|
+| | |
 
 ## str (Store)
 
+| Valid Call(s) | Description |
+|-|-|
+| | |
 
 ## call (Call)
+Calls a given subroutine by pushing the address of the instruction following this instruction to the stack and jumping to the first instruction of the subroutine. All `call` instructions must be followed (eventually) with either a `ret` instruction or a `hlt` instruction.
 
+| Valid Call(s) | Description |
+|-|-|
+| `call task` | Pushes the address of the instruction following this instruction and jumps to the label `task`. |
 
 ## ret (Return)
 
+| Valid Call(s) | Description |
+|-|-|
+| | |
 
 ## cmp (Compare)
+Compares two registers and sets the flag register accordingly. This instruction is a subtraction without any side effects. There are no restrictions on which registers are valid arguments.
 
+Given the general instruction `cmp X Y`, flags will be set as follows:
+* If the value of register X and the value of register Y are equal, then the `zero` flag will be set.
+* If the immediate value of X and the value of register Y are equal, then the `zero` flag will be set.
+* If the value of register X and the immediate value of Y are equal, then the `zero` flag will be set.
+* If the immediate value of X and the immediate value of Y are equal, then the `zero` flag will be set.
+* If the value of register X is less than the value of register Y, then the `sign` flag will be set.
+* If the immediate value of X is less than the value of register Y, then the `sign` flag will be set.
+* If the value of register X is less than the immediate value Y, then the `sign` flag will be set.
+* If the immediate value of X is less than the immediate value Y, then the `sign` flag will be set.
+
+Example(s):
+| Valid Call(s) | Description |
+|-|-|
+| `cmp A B` | Subtracts the contents of a register B from the contents of register A. If A contains an equal value to B, then the result will be zero and `zero` flag will be set. |
+| `cmp A A` | A will always be equal to A, so the result will be zero and the `zero` flag will be set. |
+| `cmp 5 A` | Subtracts the contents of register A from 5. If A contains 5, then the result will be zero and the `zero` flag will be set. |
+| `cmp 2 2` | Set the `zero` flag because 2 == 2. |
+| `cmp 2 6` | Set the `sign` flag because 6 > 2. |
 
 ## j (Jump)
 Sets instruction execution to continue at the target address.
@@ -67,8 +102,11 @@ Example(s):
 
 
 ## bne (Branch Not Equal)
+If the zero flag is set, then jump to the given label. If the zero flag is not set, then this instruction does nothing.
 
-
+| Valid Call(s) | Description |
+|-|-|
+| `bne func` | If the zero flag is set, jumps to label `func`. Otherwise, does nothing. |
 
 
 
