@@ -1,10 +1,10 @@
-![The Aires logo and file icon](https://github.com/OrionCummings/Aries/blob/main/Resources/aries-file-icon.png) 
+![The Aries logo and file icon](https://github.com/OrionCummings/Aries/blob/main/Resources/aries-file-icon.png) 
 
 # Welcome to the Aries Project Wiki!
 
-Here, you can find tons of pages explaining technical topics directly and indirectly related to the Aires Project. The following material is categorized by assumed prerequisite knowledge and marked by relevant field. There is no particular order within these categories. These markings are listed at the bottom of this page.
+Here, you can find tons of pages explaining technical topics directly and indirectly related to the Aries Project. The following material is categorized by assumed prerequisite knowledge and marked by relevant field. There is no particular order within these categories. These markings are listed at the bottom of this page.
 
-Core articles are dedicated to explaining exactly what Aires is and what it is not. Core articles aim to solidify a common understanding of the goals and requirements of this project. These articles may or may not assume an understanding of the relevant underlying concepts.
+Core articles are dedicated to explaining exactly what Aries is and what it is not. Core articles aim to solidify a common understanding of the goals and requirements of this project. These articles may or may not assume an understanding of the relevant underlying concepts.
 
 Novice articles are written for an audience that is not familiar with basic concepts in computer science, computer and electrical engineering, or systems engineering.
 
@@ -17,11 +17,11 @@ External material is material that the development has found useful over the cou
 If you have an idea for a new or existing article, please let us know by creating an issue.
 
 ### 🌑 Core Articles
-* 🔜 What is the Aires Project?
-* 🔜 What is the Aires Programming Language (APL)?
-* 🔜 What is the Aires Assembly Language (AAL)?
-* 🔜 [What is the Aires Hardware Emulator (AHE)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Emulator-(AHE)%3F)
-* 🔜 [What is the Aires Hardware Package (AHP)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aires-Hardware-Package-(AHP)%3F)
+* 🔜 What is the Aries Project?
+* 🔜 What is the Aries Programming Language (APL)?
+* 🔜 What is the Aries Assembly Language (AAL)?
+* 🔜 [What is the Aries Hardware Emulator (AHE)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aries-Hardware-Emulator-(AHE)%3F)
+* 🔜 [What is the Aries Hardware Package (AHP)?](https://github.com/OrionCummings/Aries/wiki/What-is-the-Aries-Hardware-Package-(AHP)%3F)
 * 🔜 [Who is the on the development team?](https://github.com/OrionCummings/Aries/wiki/Who-is-the-on-the-development-team%3F)
 * 🔜 How can I contribute?
   
