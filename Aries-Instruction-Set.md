@@ -45,10 +45,13 @@ Example(s):
 | | |
 
 ## ldi (Load Immediate)
+Loads a value into a given register.
 
 | Valid Call(s) | Description |
 |-|-|
-| | |
+| ldi 255 B | Loads the value 255 into register B. |
+| ldi 0xFF H | Loads the value 0xFF (255) into register H |
+| ldi 0b11111111 D | Loads the value 0b11111111 (255) into register D. |
 
 ## str (Store)
 
