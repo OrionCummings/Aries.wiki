@@ -39,25 +39,31 @@ Example(s):
 | `addi 0b1010 H` | Adds 0b1010 (10<sub>10</sub>) to the contents of register H and place the result in register H |
 
 ## ld (Load)
+Loads a value from a memory address into a given register.
 
 | Valid Call(s) | Description |
 |-|-|
-| | |
+| `ld 255 B` | Loads the value in memory at address 255 into register B. |
+| `ld 0xFF H` | Loads the value in memory at address 0xFF (255) into register H |
+| `ld 0b11111111 D` | Loads the value in memory at address 0b11111111 (255) into register D. |
 
 ## ldi (Load Immediate)
 Loads a value into a given register.
 
 | Valid Call(s) | Description |
 |-|-|
-| ldi 255 B | Loads the value 255 into register B. |
-| ldi 0xFF H | Loads the value 0xFF (255) into register H |
-| ldi 0b11111111 D | Loads the value 0b11111111 (255) into register D. |
+| `ldi 255 B` | Loads the value 255 into register B. |
+| `ldi 0xFF H` | Loads the value 0xFF (255) into register H |
+| `ldi 0b11111111 D` | Loads the value 0b11111111 (255) into register D. |
 
-## str (Store)
+## st (Store)
+Stores the value in a given register to a memory address.
 
 | Valid Call(s) | Description |
 |-|-|
-| | |
+| `st B 5` | Stores the value of register B at memory address 5. |
+| `st H 0xFF` | Stores the value of register H at memory address 0xFF (255). |
+| `st D 0b11111111` | Stores the value of register D at memory address 0b11111111 (255). |
 
 ## call (Call)
 Calls a given subroutine by pushing the address of the instruction following this instruction to the stack and jumping to the first instruction of the subroutine. All `call` instructions must be followed (eventually) with either a `ret` instruction or a `hlt` instruction.
@@ -67,10 +73,11 @@ Calls a given subroutine by pushing the address of the instruction following thi
 | `call task` | Pushes the address of the instruction following this instruction and jumps to the label `task`. |
 
 ## ret (Return)
+Returns from a subroutine called with `call`.
 
 | Valid Call(s) | Description |
 |-|-|
-| | |
+| `ret` | Returns from a subroutine. |
 
 ## cmp (Compare)
 Compares two registers and sets the flag register accordingly. This instruction is a subtraction without any side effects. There are no restrictions on which registers are valid arguments.
