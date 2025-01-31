@@ -61,9 +61,8 @@ Stores the value in a given register to a memory address.
 
 | Valid Call(s) | Description |
 |-|-|
-| `st B 5` | Stores the value of register B at memory address 5. |
-| `st H 0xFF` | Stores the value of register H at memory address 0xFF (255). |
-| `st D 0b11111111` | Stores the value of register D at memory address 0b11111111 (255). |
+| `st A B` | Stores the value of register A at memory address contained in register B. |
+| `st C C` | Stores the value of register C at memory address contained in register C. |
 
 ## call (Call)
 Calls a given subroutine by pushing the address of the instruction following this instruction to the stack and jumping to the first instruction of the subroutine. All `call` instructions must be followed (eventually) with either a `ret` instruction or a `hlt` instruction.
