@@ -1,5 +1,9 @@
 # Instructions
 
+This article contains the complete Aries Instruction Set (AIS). `.aria` files contain these instructions. The Aries CPU executes these instructions.
+
+All instructions in every valid call structure is listed here. If you find a missing one, make a pull request!
+
 ## nop (No Operation)
 Performs no operation. A nop instruction will not change the CPU state.
 
